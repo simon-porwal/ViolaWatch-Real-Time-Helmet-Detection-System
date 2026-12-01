@@ -1,4 +1,5 @@
 # ViolaWatch v2
+# 🚦 ViolaWatch — Traffic Violation Detection System
 
 Real-time **helmet violation detection** for motorcycles. It watches a live camera or an uploaded video,
 finds riders without a helmet (ignoring passengers), saves a snapshot and a clear picture of the
